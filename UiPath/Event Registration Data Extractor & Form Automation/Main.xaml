@@ -1,0 +1,246 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main"
+ xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+ xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+ xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation"
+ xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation"
+ xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib"
+ xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common"
+ xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib"
+ xmlns:ui="http://schemas.uipath.com/workflow/activities"
+ xmlns:uix="http://schemas.uipath.com/workflow/activities/uix"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="36">
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>System</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>Newtonsoft.Json</x:String>
+      <x:String>Newtonsoft.Json.Linq</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="30">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Net.Primitives</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>Newtonsoft.Json</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Reflection.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.ReaderWriter</AssemblyReference>
+      <AssemblyReference>System.Xml.XmlSerializer</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Globalization</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap:VirtualizedContainerService.HintSize="356,732" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="username">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">GetRobotCredential_1</x:String>
+            <x:String x:Key="SourcePropertyName">Username</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+      <Variable x:TypeArguments="ss:SecureString" Default="[new System.Security.SecureString]" Name="password">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:String x:Key="SourceIdRef">GetRobotCredential_1</x:String>
+            <x:String x:Key="SourcePropertyName">Password</x:String>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </Variable>
+      <Variable x:TypeArguments="sd:DataTable" Default="[new System.Data.DataTable With {.TableName = &quot;TableName&quot;}]" Name="ExtractedDataTable" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:ManualTrigger Result="{x:Null}" DisplayName="Manual Trigger" sap2010:WorkflowViewState.IdRef="ManualTrigger_1" />
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Use Browser Chrome: Streamlit" HealingAgentBehavior="Job" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" IsDisplayNameAuto="True" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Always]" ScopeGuid="b9c85d35-8ea9-4d4d-8d34-d8cb731c72b2" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <ui:GetRobotCredential TimeoutMS="{x:Null}" AssetName="Event Registration App Credentials " CacheStrategy="None" DisplayName="Get Credential" sap2010:WorkflowViewState.IdRef="GetRobotCredential_1" Password="[password]" Username="[username]" />
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into - User Name" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="b9c85d35-8ea9-4d4d-8d34-d8cb731c72b2" Text="[string.Format(&quot;{0}&quot;, username)]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="uipath-registration-app.streamlit.app" DesignTimeRectangle="335, 419, 702, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl id=':r6:' tag='INPUT' type='text' class='st-emotion-cache-1gwhat6 e1x3nh093' aaname='User name' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="e107dc1c-02d0-4d49-99b0-1d5d0e6f520c" InformativeScreenshot="ea04af0240d3a3937d364207241edb1b.jpg" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Streamlit' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="334, 389, 704, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl tag='LABEL' type='' class='st-emotion-cache-1y4e5oc eyxlljl0' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='User name' /&gt;" Guid="f091e920-6ca3-445a-8272-63e5489da68c" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into  - Password" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="b9c85d35-8ea9-4d4d-8d34-d8cb731c72b2" SecureText="[password]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="uipath-registration-app.streamlit.app" DesignTimeRectangle="335, 503, 670, 36" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl id=':rc:' tag='INPUT' type='password' class='st-emotion-cache-1gwhat6 e1x3nh093' aaname='Password' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b9435797-cc04-44ff-8bf7-323e118c2c01" InformativeScreenshot="17961a7db091fa2171022b645d805cd3.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Streamlit' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="334, 473, 704, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl type='' tag='LABEL' class='st-emotion-cache-1y4e5oc eyxlljl0' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Password' /&gt;" Guid="6945686e-77c9-47e8-aed6-78df036992cc" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9c85d35-8ea9-4d4d-8d34-d8cb731c72b2" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="uipath-registration-app.streamlit.app" DesignTimeRectangle="334, 557, 69, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl aaname='Submit' parentid='stMain' tag='BUTTON' type='' class='st-emotion-cache-13ijj3h e1aouyeq2' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Submit' /&gt;" Guid="802f6d65-c851-411c-9f78-c64bba405ce6" InformativeScreenshot="b67caea7d020f35b98cedc8c5d744055.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Streamlit' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NCheckState DisplayName="Check App State 'Event Registration App'" HealingAgentBehavior="Disabled" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="b9c85d35-8ea9-4d4d-8d34-d8cb731c72b2" Version="V5">
+              <uix:NCheckState.IfExists>
+                <Sequence DisplayName="Target appears" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit' 1" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9c85d35-8ea9-4d4d-8d34-d8cb731c72b2" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="uipath-registration-app.streamlit.app" DesignTimeRectangle="347, 566, 43, 22" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' /&gt;&lt;webctrl aaname='Submit' tag='P' /&gt;" Guid="d7498ba5-5eb5-4aa4-9b32-f7384af8d4a0" InformativeScreenshot="ccdc2e977b15594d29607e5e2f9d37d2.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Streamlit' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                </Sequence>
+              </uix:NCheckState.IfExists>
+              <uix:NCheckState.IfNotExists>
+                <Sequence DisplayName="Target does not appear" sap2010:WorkflowViewState.IdRef="Sequence_4" />
+              </uix:NCheckState.IfNotExists>
+              <uix:NCheckState.Target>
+                <uix:TargetAnchorable BrowserURL="uipath-registration-app.streamlit.app" DesignTimeRectangle="334, 414, 442, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl id=':r1:' tag='SPAN' type='' class='st-emotion-cache-0 e1yqkw3v3' aaname='Event Registration App' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Event Registration App' /&gt;" Guid="0951b448-c101-44c8-adef-009c3348a8cf" InformativeScreenshot="21406633bafa44c076e4dfb85abfb3bc.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Streamlit' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="334, 496, 71, 37" ElementType="Text" FuzzySelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' matching:src='fuzzy' fuzzylevel:src='0.0' /&gt;&lt;webctrl id=':r2:' tag='SPAN' type='' class='st-emotion-cache-0 e1yqkw3v3' aaname='Log in' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Log in' /&gt;" Guid="ef328956-e768-44f3-bc9b-f00ba92bf1f4" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NCheckState.Target>
+            </uix:NCheckState>
+            <uix:NExtractDataGeneric x:TypeArguments="sd:DataTable" ContinueOnError="True" DisplayName="Extract Table Data 'TABLE'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Table' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;	&lt;Column xsi:type='DataColumn' ReferenceName='Column-0' ReferenceIdx='0' Name='Name'&gt;&#xA;		&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;		&lt;ValidationErrorMessage /&gt;&#xA;		&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;		&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;	&lt;/Column&gt;&#xA;	&lt;Column xsi:type='DataColumn' ReferenceName='Column-1' ReferenceIdx='1' Name='Company'&gt;&#xA;		&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;		&lt;ValidationErrorMessage /&gt;&#xA;		&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;		&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;	&lt;/Column&gt;&#xA;	&lt;Column xsi:type='DataColumn' ReferenceName='Column-2' ReferenceIdx='2' Name='Role'&gt;&#xA;		&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;		&lt;ValidationErrorMessage /&gt;&#xA;		&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;		&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;	&lt;/Column&gt;&#xA;	&lt;Column xsi:type='DataColumn' ReferenceName='Column-3' ReferenceIdx='3' Name='Email'&gt;&#xA;		&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;		&lt;ValidationErrorMessage /&gt;&#xA;		&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;		&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;	&lt;/Column&gt;&#xA;	&lt;Column xsi:type='DataColumn' ReferenceName='Column-4' ReferenceIdx='4' Name='Ticket type'&gt;&#xA;		&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;		&lt;ValidationErrorMessage /&gt;&#xA;		&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;		&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;		&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;	&lt;/Column&gt;&#xA;	&lt;Column xsi:type='DataNextLink' /&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract-table get_columns_name='1' get_empty_columns='1' columns_name_source='Longest'&gt;&lt;column name='Column-0' attr='fulltext' /&gt;&lt;column name='Column-1' attr='fulltext' /&gt;&lt;column name='Column-2' attr='fulltext' /&gt;&lt;column name='Column-3' attr='fulltext' /&gt;&lt;column name='Column-4' attr='fulltext' /&gt;&lt;/extract-table&gt;" ExtractedData="[ExtractedDataTable]" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_2" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="b9c85d35-8ea9-4d4d-8d34-d8cb731c72b2" Version="V5">
+              <uix:NExtractDataGeneric.NextLink>
+                <uix:TargetAnchorable BrowserURL="uipath-registration-app.streamlit.app" DesignTimeRectangle="886, 545, 43, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' /&gt;&lt;webctrl aaname='Next ➡' tag='P' /&gt;" Guid="9c4f8e9e-50ac-451f-8128-6d3281bdd3e6" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Streamlit' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.PointOffset>
+                    <uix:PointOffset X="0" Y="0" />
+                  </uix:TargetAnchorable.PointOffset>
+                </uix:TargetAnchorable>
+              </uix:NExtractDataGeneric.NextLink>
+              <uix:NExtractDataGeneric.Target>
+                <uix:TargetAnchorable BrowserURL="https://uipath-registration-app.streamlit.app/" DesignTimeRectangle="334, 386, 704, 872" ElementType="Table" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl src='//uipath-registration-app.streamlit.app/~/+/' tag='IFRAME' /&gt;&lt;webctrl tag='TABLE' /&gt;" Guid="5433a24e-3cb9-4b31-bcee-63900dc68fbc" InformativeScreenshot="a633eb735c5425ea6565ec4a6eb54d59.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Streamlit' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NExtractDataGeneric.Target>
+            </uix:NExtractDataGeneric>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1382, 744" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="1c9c4b7339a564dedd63c2df619f603c.jpg" Selector="&lt;html app='chrome.exe' title='Streamlit' /&gt;" Url="https://uipath-registration-app.streamlit.app/" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Conference Contacts" HealingAgentBehavior="Job" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" IsDisplayNameAuto="True" ScopeGuid="4441160b-b3d8-4ac9-a9d7-cc9e41f6d55e" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[ExtractedDataTable]" DisplayName="For Each Row in Data Table" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+              <ui:ForEachRow.Body>
+                <ActivityAction x:TypeArguments="sd:DataRow">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Body" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                    <uix:NFillForm DataSource="[CurrentRow]" DisplayName="Fill Form" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NFillForm_1" ScopeIdentifier="4441160b-b3d8-4ac9-a9d7-cc9e41f6d55e" Version="V5" />
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="4441160b-b3d8-4ac9-a9d7-cc9e41f6d55e" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="forms.cloud.microsoft/pages/responsepage.aspx" CVScreenId="6c17de4c-d923-4a3c-b2e2-6f8f0ac32576" CvElementArea="316, 463, 90, 43" CvTextArea="337, 478, 49, 13" CvTextArgument="Submit" CvType="Button" DesignTimeRectangle="318, 465, 87, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl class='css-191' tag='BUTTON' type='' aaname='Submit' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Submit' /&gt;" Guid="a1ce73ec-9f55-4b89-897c-525d3bba6659" InformativeScreenshot="c3da4d7e79b3dea13d84487599af3e6e.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conference Contacts' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                              <uix:Target DesignTimeRectangle="318, 525, 802, 18" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='-_-198' parentid='form-main-content1' tag='DIV' type='' aaname='Never give out your password.' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Never give out your password.Report abuse' /&gt;" Guid="c89e341e-6f8d-4505-96ea-6effcb3219ed" SearchSteps="FuzzySelector" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit another response'" HealingAgentBehavior="SameAsCard" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="4441160b-b3d8-4ac9-a9d7-cc9e41f6d55e" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="forms.cloud.microsoft/pages/responsepage.aspx" DesignTimeRectangle="606, 641, 155, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Submit another response' tag='SPAN' /&gt;" Guid="6b1a60d7-b78b-4edc-ac9c-e84cec97c21b" InformativeScreenshot="1f5d260db05a2aedf7e8ab1868e5534c.jpg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conference Contacts' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                              <uix:Target DesignTimeRectangle="602, 581, 163, 40" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Save my response' tag='BUTTON' type='' class='css-275' aaname='Save my response' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Save my response' /&gt;" Guid="61435247-e1b5-4e20-930d-e2571749370e" SearchSteps="FuzzySelector" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                  </Sequence>
+                </ActivityAction>
+              </ui:ForEachRow.Body>
+            </ui:ForEachRow>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1382, 744" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADjSURBVDhPY4AB82MXBID4PRD/JwG/h2qHG4BN0X/Tw2f/Ky5b+19q9kIwBrFBYiA5qHYIQNcIwyAN/C2d/5lzCsAYxAaJgeQYmJvb3wPxf3yYpRWhGYZBLjE+eApsAFZN6JjR0gbDAJgL4IoOPHj4Hxk4LVoKl2N3coFrRvcCigGNBw/D+chYMDgMeyAiKwIZADME3SDp5AywBnSMYcCDDx/gBiHLMZpZoIQBDBPtBYoN4PUNgIcBCGM1AB/GZwDBhMRc14TbAGQA8icuLFJSSdgAmCApGKoVAoAC79EV4McF7wGS5hcjN4jnVwAAAABJRU5ErkJggg==" InformativeScreenshot="1ef5917dc34d20862746e5f54ee2b48c.jpg" Selector="&lt;html app='chrome.exe' title='Conference Contacts' /&gt;" Url="https://forms.cloud.microsoft/pages/responsepage.aspx?id=Kj012FOxF02IJ5AsUfcjV6dYx_Rv13RDp5b_n_KH_8dUQktYRTVOTFRQOTZXVElHNUxaMVdSRENNUC4u&amp;route=shorturl" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
