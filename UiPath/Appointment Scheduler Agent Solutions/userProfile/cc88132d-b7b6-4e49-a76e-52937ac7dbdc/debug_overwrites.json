@@ -1,0 +1,62 @@
+{
+  "docVersion": "1.0.0",
+  "tenants": [
+    {
+      "tenantKey": "e1e6fa80-fe90-4040-b5dd-f602c720076c",
+      "resources": [
+        {
+          "solutionResourceKey": "59d4531c-1bcc-4d8b-af0e-f344ac53be2a",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "59d4531c-1bcc-4d8b-af0e-f344ac53be2a",
+            "resourceName": "Microsoft OneDrive \u0026 SharePoint",
+            "folderKey": "08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "type": "Reference",
+            "kind": "connection"
+          }
+        },
+        {
+          "solutionResourceKey": "bb9ae343-e8ee-4481-8acc-6d1ad970a035",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "bb9ae343-e8ee-4481-8acc-6d1ad970a035",
+            "resourceName": "Microsoft Outlook 365",
+            "folderKey": "08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "type": "Reference",
+            "kind": "connection"
+          }
+        },
+        {
+          "solutionResourceKey": "6a9d04af-e3f6-40cd-6ca1-08df46a5d7dd",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "6a9d04af-e3f6-40cd-6ca1-08df46a5d7dd",
+            "resourceName": "AppointmentSchedulerIndex",
+            "folderKey": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "folderFullyQualifiedName": "Shared",
+            "folderPath": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "type": "Reference",
+            "kind": "index"
+          }
+        },
+        {
+          "solutionResourceKey": "2c6a887c-c644-41fe-9f87-286c9273db2a",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "2c6a887c-c644-41fe-9f87-286c9273db2a",
+            "resourceName": "Microsoft OneDrive \u0026 SharePoint",
+            "folderKey": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "folderFullyQualifiedName": "Shared",
+            "folderPath": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "type": "Reference",
+            "kind": "connection"
+          }
+        }
+      ]
+    }
+  ]
+}

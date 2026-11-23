@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Process",
+  "Name": "Appointment Reply Worklfow",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

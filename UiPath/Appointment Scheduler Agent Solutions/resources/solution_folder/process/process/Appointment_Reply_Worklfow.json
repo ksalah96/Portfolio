@@ -1,0 +1,64 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Appointment Reply Worklfow",
+    "kind": "process",
+    "type": "process",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "cd65c057-ac86-4302-bf02-213e1b2416a3",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Appointment Reply Worklfow",
+        "kind": "package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "referencedAssets": null,
+      "entryPointUniqueId": null,
+      "inputArgumentsSchema": null,
+      "outputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": null,
+      "outputArgumentsSchemaV2": null,
+      "type": "Process",
+      "name": "Appointment Reply Worklfow",
+      "description": null,
+      "package": {
+        "key": "dcf62ea2-d239-4e3a-9ae3-4c10ca2e6f07"
+      },
+      "packageName": "Appointment.Scheduler.Agent.Solutions.process.Appointment.Reply.Worklfow",
+      "packageVersion": null,
+      "entryPointName": null,
+      "inputArguments": null,
+      "jobPriority": "Medium",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "jobRecording": "Disabled",
+      "targetFrameworkValue": "Portable",
+      "duration": 40,
+      "frequency": 500,
+      "quality": 100,
+      "remoteControlAccess": "None",
+      "environmentVariables": null,
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": null,
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "2a7dc904-1a32-458a-8e0b-83dd2d95c8fa"
+  }
+}

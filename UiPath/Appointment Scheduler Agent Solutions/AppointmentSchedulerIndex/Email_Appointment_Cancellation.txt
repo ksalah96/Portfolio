@@ -1,0 +1,21 @@
+Dear [Customer Name],
+I have successfully processed your cancellation request for the appointment that was scheduled for [Day], [Date] at [Time].
+
+Cancelled Appointment Details:
+Date: [Day], [Date]
+Time: [Start Time] - [End Time]
+Location: Autoville, Agentic Lane, Studio 2 - 101010
+
+Important Information:
+Your appointment slot has been released and is now available for other customers.
+There are no cancellation charges.
+
+If you'd like to book a new appointment, please reply to this email with your preferred date and time, or
+contact us at least 24 hours in advance.
+Our contact number: +1-9908090910
+
+We understand that schedules change, and we're here to accommodate your needs whenever possible.
+
+Best regards,
+Appointment Agent
+Sentient Solutions

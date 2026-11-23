@@ -1,0 +1,29 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Microsoft OneDrive \u0026 SharePoint_1",
+    "kind": "connection",
+    "type": "uipath-microsoft-onedrive",
+    "apiVersion": "integrationservice.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "connectorName": "Microsoft OneDrive \u0026 SharePoint",
+      "name": "Microsoft OneDrive \u0026 SharePoint_1",
+      "description": null,
+      "authenticationType": "AuthenticateAfterDeployment",
+      "connectorVersion": "1.45.1",
+      "connectorKey": "uipath-microsoft-onedrive",
+      "pollingInterval": 5
+    },
+    "locks": [],
+    "key": "2c6a887c-c644-41fe-9f87-286c9273db2a"
+  }
+}

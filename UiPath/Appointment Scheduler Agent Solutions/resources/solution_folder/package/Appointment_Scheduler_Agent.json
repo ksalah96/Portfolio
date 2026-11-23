@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Appointment Scheduler Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "1bcad152-5b2d-4a6a-b43f-843a93c0b4ec",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Appointment Scheduler Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "ee5cb86b-1e77-44e5-8a0a-b4eeda2ae99d"
+  }
+}

@@ -1,0 +1,23 @@
+Dear [Customer Name],
+I'm pleased to confirm your appointment scheduled for [Day], [Date] at [Time] with our representative.
+
+Appointment Details:
+Date: [Day], [Date]
+Time: [Start Time] - [End Time]
+Location: Autoville, Agentic Lane, Studio 2 - 101010
+
+Important Reminders:
+
+Please arrive 15 minutes early for check-in
+Bring a valid ID and any relevant documents
+If you need to reschedule or cancel, please contact us at least 24 hours in advance
+Our contact number: +1-9908090910
+
+What to Expect:
+We'll discuss on the use case you shared with us earlier, particularly on the automation feasibility and how agents
+can enhance specific parts of your business process.
+We look forward to seeing you and providing excellent service!
+
+Best regards,
+Appointment Agent
+Sentient Solutions

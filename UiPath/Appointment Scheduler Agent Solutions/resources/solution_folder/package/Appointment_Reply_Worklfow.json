@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Appointment Reply Worklfow",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "cd65c057-ac86-4302-bf02-213e1b2416a3",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Appointment Reply Worklfow",
+      "description": null
+    },
+    "locks": [],
+    "key": "dcf62ea2-d239-4e3a-9ae3-4c10ca2e6f07"
+  }
+}

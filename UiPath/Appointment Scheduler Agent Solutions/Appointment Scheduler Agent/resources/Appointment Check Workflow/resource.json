@@ -1,0 +1,42 @@
+{
+  "$resourceType": "tool",
+  "id": "24492ff4-6d47-4cfd-ac17-3fe8cdd54f7c",
+  "referenceKey": "b8b93332-56c1-4d4b-8322-3b3b2d566d16",
+  "name": "Appointment Check Workflow",
+  "type": "process",
+  "description": "This tool checks for incoming customer request and takes the appropriate action of either confirmation, cancelation, or rescheduling",
+  "location": "solution",
+  "isEnabled": true,
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "in_CustomerName": {
+        "type": "string"
+      },
+      "in_CustomerRequest": {
+        "type": "string"
+      },
+      "in_CustomerDate": {
+        "type": "string"
+      }
+    },
+    "required": []
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "out_ProcessReturn": {
+        "type": "string"
+      }
+    }
+  },
+  "settings": {},
+  "guardrail": {
+    "policies": []
+  },
+  "argumentProperties": {},
+  "properties": {
+    "processName": "Appointment Check Workflow",
+    "folderPath": "solution_folder"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "3.0.0.0",
+  "bundleHash": "F7OTqSrr03CWgTJ01MryAnlAkPAfvCo6NVU9Nyi6GI",
+  "addedAssemblyNames": [],
+  "discardedAssemblyNames": [],
+  "discardedAssemblyReplacements": {},
+  "assembliesJitInfo": {
+    "Studio.Generated.TypedDataRow1": {
+      "createdAt": "2026-11-23T12:45:00.9671861+02:00",
+      "providerName": "TypedDataTable",
+      "rootNamespace": "System.Data",
+      "typeNames": [
+        "DataTable1",
+        "DataColumnCollection1",
+        "DataRow1",
+        "DataRowCollection1"
+      ]
+    },
+    "Appointment_Schedule.aPsSa3fO59H1QkrYQaED7M1": {
+      "createdAt": "2026-11-23T13:53:36.2750481+02:00",
+      "providerName": "CustomEntities",
+      "rootNamespace": "UiPath.System.Activities.ViewModels.SWEntities.Appointment_Scheduler_Agent_Input.Bundle",
+      "typeNames": [
+        "Appointment_Scheduler_Agent_Input"
+      ]
+    },
+    "Appointment_Schedule.ELs8w2SihiF1Rwj6F73aaK1": {
+      "createdAt": "2026-11-23T13:53:37.2474442+02:00",
+      "providerName": "CustomEntities",
+      "rootNamespace": "UiPath.System.Activities.ViewModels.SWEntities.Appointment_Scheduler_Agent_Output.Bundle",
+      "typeNames": [
+        "Appointment_Scheduler_Agent_Output"
+      ]
+    }
+  }
+}

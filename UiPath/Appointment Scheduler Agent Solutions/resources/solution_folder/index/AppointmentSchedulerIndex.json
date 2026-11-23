@@ -1,0 +1,38 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "AppointmentSchedulerIndex",
+    "kind": "index",
+    "apiVersion": "ecs.uipath.com/v2",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Microsoft OneDrive \u0026 SharePoint_1",
+        "kind": "connection"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "AppointmentSchedulerIndex",
+      "description": "The context for appointment scheduler agent",
+      "connectionReference": {
+        "name": "Microsoft OneDrive \u0026 SharePoint_1",
+        "key": "2c6a887c-c644-41fe-9f87-286c9273db2a",
+        "folderKey": "66595d19-7626-4dc4-a143-9bff2bc102c0"
+      },
+      "fileNameGlob": "TXT",
+      "dataSourceType": "Connection",
+      "includeSubfolders": true,
+      "ingestionType": "Basic",
+      "encrypted": false
+    },
+    "locks": [],
+    "key": "6a9d04af-e3f6-40cd-6ca1-08df46a5d7dd"
+  }
+}

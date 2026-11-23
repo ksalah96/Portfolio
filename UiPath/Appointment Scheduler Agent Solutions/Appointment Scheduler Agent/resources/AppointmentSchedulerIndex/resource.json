@@ -1,0 +1,25 @@
+{
+  "$resourceType": "context",
+  "id": "5f541d7e-9e2f-4fae-9930-2f228d7d600f",
+  "referenceKey": "6a9d04af-e3f6-40cd-6ca1-08df46a5d7dd",
+  "name": "AppointmentSchedulerIndex",
+  "description": "The context for appointment scheduler agent",
+  "contextType": "index",
+  "folderPath": "solution_folder",
+  "indexName": "AppointmentSchedulerIndex",
+  "settings": {
+    "query": {
+      "description": "The query for the Semantic strategy.",
+      "variant": "dynamic"
+    },
+    "threshold": 0,
+    "resultCount": 3,
+    "retrievalMode": "semantic",
+    "folderPathPrefix": {
+      "variant": "static"
+    },
+    "fileExtension": {
+      "value": "All"
+    }
+  }
+}

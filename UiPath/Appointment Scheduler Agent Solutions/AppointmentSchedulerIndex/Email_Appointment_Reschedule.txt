@@ -1,0 +1,27 @@
+Dear [Customer Name],
+I'm happy to confirm that your appointment has been successfully rescheduled as requested.
+
+Previous Appointment:
+
+Original Date: [Original Day], [Original Date]
+Original Time: [Original Start Time] - [Original End Time]
+
+New Appointment Details:
+
+New Date: [New Day], [New Date]
+New Time: [New Start Time] - [New End Time]
+Location: Autoville, Agentic Lane, Studio 2 - 101010
+
+Important Reminders:
+Please arrive 15 minutes early for check-in.
+Bring a valid ID and any relevant documents.
+If you need to reschedule or cancel, please contact us at least 24 hours in advance.
+Our contact number: +1-9908090910
+
+What to Expect:
+We'll discuss on the use case you shared with us earlier, particularly on the automation feasibility and how agents can enhance specific parts of your business process.
+
+Thank you for your flexibility, and we look forward to seeing you at your new appointment time!
+Best regards,
+Appointment Agent
+Sentient Solutions

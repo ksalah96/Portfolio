@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Process",
+  "Name": "Appointment Check Workflow",
+  "Description": null,
+  "MainFile": "Main.xaml"
+}

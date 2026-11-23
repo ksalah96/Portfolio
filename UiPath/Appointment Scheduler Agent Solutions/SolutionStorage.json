@@ -1,0 +1,17 @@
+{
+  "SolutionId": "421ef1c8-8800-49a9-47c0-08df46f5f479",
+  "Projects": [
+    {
+      "ProjectId": "6886ce32-513f-4c33-b9dd-30f5a0d429e8",
+      "ProjectRelativePath": "Appointment Check Workflow/project.uiproj"
+    },
+    {
+      "ProjectId": "39391cbe-2e54-4f3a-abb3-66c50ad55418",
+      "ProjectRelativePath": "Appointment Reply Worklfow/project.uiproj"
+    },
+    {
+      "ProjectId": "06896b37-9307-4381-8340-db740137cd47",
+      "ProjectRelativePath": "Appointment Scheduler Agent/project.uiproj"
+    }
+  ]
+}

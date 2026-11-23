@@ -1,0 +1,20 @@
+Dear [Customer Name],
+Thank you for contacting us regarding your appointment. I've thoroughly searched our booking system using the information you provided, but unfortunately, I was unable to locate an existing appointment under your name.
+
+Possible Reasons:
+
+The appointment may have been booked under a different name or contact information.
+The appointment might have been previously cancelled.
+There could be a discrepancy in the date or time details.
+Request you to kindly cross check and try again.
+
+How We Can Help:
+
+Reply to this email with any additional booking details you have, or call us at 087-0908090910
+Call us at [Phone Number] to speak with a representative
+If you need to schedule a new appointment, we'd be happy to find a suitable time slot
+
+We apologize for any inconvenience and are committed to resolving this matter promptly.
+Best regards,
+Appointment Agent
+Sentient Solutions

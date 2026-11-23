@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Appointment Check Workflow",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "2b366493-4c9f-4145-aea1-c96ef1a03d56",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "Appointment Check Workflow",
+      "description": null
+    },
+    "locks": [],
+    "key": "13e61462-ba01-49b0-90b8-1a8094438b25"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "fileName": "evaluation-set-default.json",
+  "id": "98290193-7b67-4bbf-85dc-cb390dcea7bc",
+  "name": "Default Evaluation Set",
+  "batchSize": 10,
+  "evaluatorRefs": [
+    "24e933c9-55b5-48ca-a0c0-7ef4c3c783c3"
+  ],
+  "evaluations": [
+    {
+      "id": "15a7d67d-f5a7-4af3-b4fd-3c4db50d4548",
+      "name": "Debug Run 11/23/2026, 2:03:00 PM",
+      "inputs": {
+        "EmailAddress": "emma.johnson@example.com",
+        "EmailBody": "\"Hello,  I hope this message finds you well. I just wanted to confirm my appointment scheduled for June 2nd at 10:00 AM. Could you please confirm that everything is set on your end?  Thank you very much!  Best regards, Emma Johnson\""
+      },
+      "expectedOutput": {
+        "EmailReply": "Dear Emma Johnson,\n\nThank you for your message. Our records show an appointment scheduled for June 2, 2025, at 10:00 AM. This does not match the June 2 appointment you referenced, so please let us know if you would like us to review a different appointment date.\n\nKind regards,\nAppointment Agent"
+      },
+      "expectedAgentBehavior": "",
+      "simulationInstructions": "",
+      "simulateInput": false,
+      "inputGenerationInstructions": "",
+      "simulateTools": false,
+      "evalSetId": "98290193-7b67-4bbf-85dc-cb390dcea7bc",
+      "createdAt": "2026-11-23T12:03:00.804Z",
+      "updatedAt": "2026-11-23T12:03:00.804Z",
+      "source": "firstSuccessfulRun"
+    }
+  ],
+  "modelSettings": [],
+  "createdAt": "2026-11-23T10:45:49.326Z",
+  "updatedAt": "2026-11-23T12:03:00.804Z",
+  "agentMemoryEnabled": false,
+  "agentMemorySettings": [],
+  "lineByLineEvaluation": false
+}
