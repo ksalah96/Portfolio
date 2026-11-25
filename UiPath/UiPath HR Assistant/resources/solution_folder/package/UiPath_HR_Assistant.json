@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "UiPath HR Assistant",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "41e35b79-53a9-4bdc-86f8-7f14885aaa4a",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "UiPath HR Assistant",
+      "description": null
+    },
+    "locks": [],
+    "key": "90eab3e8-16dd-438e-ab22-767744550698"
+  }
+}

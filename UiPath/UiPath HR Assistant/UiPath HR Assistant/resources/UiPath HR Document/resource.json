@@ -1,0 +1,25 @@
+{
+  "$resourceType": "context",
+  "id": "77515e01-b774-44cd-bb5a-e6c260908147",
+  "referenceKey": "0b6e1718-9040-457a-993d-08df46d28ef2",
+  "name": "UiPath HR Document",
+  "description": "Answer questions about UiPath's holiday schedul, PTO policy, and travel policy.",
+  "contextType": "index",
+  "folderPath": "solution_folder",
+  "indexName": "UiPath HR Document",
+  "settings": {
+    "query": {
+      "description": "The query for the Semantic strategy.",
+      "variant": "dynamic"
+    },
+    "threshold": 0,
+    "resultCount": 5,
+    "retrievalMode": "semantic",
+    "folderPathPrefix": {
+      "variant": "static"
+    },
+    "fileExtension": {
+      "value": "All"
+    }
+  }
+}

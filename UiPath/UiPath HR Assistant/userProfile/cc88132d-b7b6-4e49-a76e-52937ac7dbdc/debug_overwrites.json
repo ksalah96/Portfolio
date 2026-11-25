@@ -1,0 +1,49 @@
+{
+  "docVersion": "1.0.0",
+  "tenants": [
+    {
+      "tenantKey": "e1e6fa80-fe90-4040-b5dd-f602c720076c",
+      "resources": [
+        {
+          "solutionResourceKey": "0b6e1718-9040-457a-993d-08df46d28ef2",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "0b6e1718-9040-457a-993d-08df46d28ef2",
+            "resourceName": "UiPath HR Document",
+            "folderKey": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "folderFullyQualifiedName": "Shared",
+            "folderPath": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "type": "Reference",
+            "kind": "index"
+          }
+        },
+        {
+          "solutionResourceKey": "dd5bc1d7-d2f2-4f83-b0e9-beb8a76d2e66",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "dd5bc1d7-d2f2-4f83-b0e9-beb8a76d2e66",
+            "resourceName": "UiPath HR Document",
+            "folderKey": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "folderFullyQualifiedName": "Shared",
+            "folderPath": "66595d19-7626-4dc4-a143-9bff2bc102c0",
+            "type": "Reference",
+            "kind": "bucket"
+          }
+        },
+        {
+          "solutionResourceKey": "bb9ae343-e8ee-4481-8acc-6d1ad970a035",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "bb9ae343-e8ee-4481-8acc-6d1ad970a035",
+            "resourceName": "Microsoft Outlook 365",
+            "folderKey": "08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "type": "Reference",
+            "kind": "connection"
+          }
+        }
+      ]
+    }
+  ]
+}

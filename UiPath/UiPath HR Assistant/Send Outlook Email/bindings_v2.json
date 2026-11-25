@@ -1,0 +1,24 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "resource": "Connection",
+      "key": "bb9ae343-e8ee-4481-8acc-6d1ad970a035",
+      "activityId": "Send_Email_1",
+      "activityDisplayName": "Send Email",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "bb9ae343-e8ee-4481-8acc-6d1ad970a035",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "UseConnectionService": "true",
+        "Connector": "uipath-microsoft-outlook365",
+        "ActivityName": "Send Email",
+        "BindingsVersion": "2.2",
+        "SolutionsSupport": "true"
+      }
+    }
+  ]
+}

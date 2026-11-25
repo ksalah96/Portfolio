@@ -1,0 +1,185 @@
+{
+  "fileName": "evaluation-set-default.json",
+  "id": "0a8ba7a2-1b6c-4a50-ab6f-7467955ff34c",
+  "name": "Default Evaluation Set",
+  "batchSize": 10,
+  "evaluatorRefs": [
+    "e8526bd5-b99e-455a-899a-d044b4d31057"
+  ],
+  "evaluations": [
+    {
+      "id": "53d7ebc4-7a20-407f-ada8-02f6ebc25545",
+      "name": "From Run 11/25/2026, 1:40:10 PM",
+      "inputs": {},
+      "expectedOutput": {},
+      "expectedAgentBehavior": "",
+      "simulationInstructions": "",
+      "simulateInput": false,
+      "inputGenerationInstructions": "",
+      "simulateTools": false,
+      "evalSetId": "0a8ba7a2-1b6c-4a50-ab6f-7467955ff34c",
+      "createdAt": "2026-11-25T11:45:56.912Z",
+      "updatedAt": "2026-11-25T11:45:56.912Z",
+      "source": "manual",
+      "conversationalInputs": {
+        "conversationHistory": [
+          [
+            {
+              "role": "user",
+              "text": "how many holidays in us ?",
+              "attachments": []
+            },
+            {
+              "role": "agent",
+              "text": "Which calendar year do you mean for the U.S. holiday schedule?"
+            }
+          ],
+          [
+            {
+              "role": "user",
+              "text": "2023",
+              "attachments": []
+            },
+            {
+              "role": "agent",
+              "text": "",
+              "toolCalls": [
+                {
+                  "name": "UiPath_HR_Document",
+                  "arguments": {
+                    "query": "UiPath US holiday schedule 2023 number of holidays"
+                  },
+                  "result": {
+                    "value": {
+                      "documents": [
+                        {
+                          "metadata": {
+                            "source": "agentcorp_pto_guidelines_2025.pdf",
+                            "search_id": "bf0161ec-286a-4699-ac17-30c463e16916",
+                            "reference": "https://cloud.uipath.com/d69578ec-a00a-431a-8dd9-bc1483ffa60f/e1e6fa80-fe90-4040-b5dd-f602c720076c/ecs_/v1.1/reference/IAHw4Tk4NGY2OWU0LTZiYTgtNGEyMC0zYWM3LTA4ZGY0NmQyOGVmMz8lMmY_YWdlbnRjb3JwX3B0b19ndWlkZWxpbmVzXzIwMjUucGRm",
+                            "page_number": "1",
+                            "score": 0.7800217578103048
+                          },
+                          "page_content": "UiPath Agent Corp\n Paid Time Off (PTO) Guidelines 2025\n"
+                        },
+                        {
+                          "metadata": {
+                            "source": "agentcorp_country_specific_holidays_2025.pdf",
+                            "search_id": "bf0161ec-286a-4699-ac17-30c463e16916",
+                            "reference": "https://cloud.uipath.com/d69578ec-a00a-431a-8dd9-bc1483ffa60f/e1e6fa80-fe90-4040-b5dd-f602c720076c/ecs_/v1.1/reference/IAHw4Tk4NGY2OWU0LTZiYTgtNGEyMC0zYWM3LTA4ZGY0NmQyOGVmMz8lMmY_YWdlbnRjb3JwX2NvdW50cnlfc3BlY2lmaWNfaG9saWRheXNfMjAyNS5wZGY=",
+                            "page_number": "44",
+                            "score": 0.7634980839096425
+                          },
+                          "page_content": "United States\nDay        Date         Holiday\nTuesday    01-Apr-2025  Agent Family Day\nFriday     03-Jan-2025  Future of Work Day\nSaturday   06-Dec-2025  Cloud Celebration\nFriday     06-Jun-2025  Data Science Festival\nWednesday  07-May-2025  Tech Harmony Day\nTuesday    09-Sep-2025  Cyber Security Awareness Day\nFriday     10-Jan-2025  Agent Wellness Day\nSaturday   10-May-2025  National AI Day\nTuesday    14-Oct-2025  Creative Coding Day\nThursday   17-Jul-2025  UiPath Agent Corp Day\nFriday     19-Sep-2025  Robot Appreciation Day\nThursday   20-Nov-2025  Digital Transformation Day\nWednesday  24-Sep-2025  Cyber Security Awareness Day\nWednesday  30-Jul-2025  Robot Appreciation Day\nFriday     30-May-2025  Tech Harmony Day"
+                        },
+                        {
+                          "metadata": {
+                            "source": "agentcorp_country_specific_holidays_2025.pdf",
+                            "search_id": "bf0161ec-286a-4699-ac17-30c463e16916",
+                            "reference": "https://cloud.uipath.com/d69578ec-a00a-431a-8dd9-bc1483ffa60f/e1e6fa80-fe90-4040-b5dd-f602c720076c/ecs_/v1.1/reference/IAHw4Tk4NGY2OWU0LTZiYTgtNGEyMC0zYWM3LTA4ZGY0NmQyOGVmMz8lMmY_YWdlbnRjb3JwX2NvdW50cnlfc3BlY2lmaWNfaG9saWRheXNfMjAyNS5wZGY=",
+                            "page_number": "1",
+                            "score": 0.7516706091260064
+                          },
+                          "page_content": "UiPath Agent Corp\nCustomized Global Holiday Calendar 2025\nAustralia – Brisbane\nDay        Date         Holiday\nTuesday    02-Dec-2025  National AI Day\nFriday     04-Apr-2025  Cyber Security Awareness Day\nFriday     05-Sep-2025  Creative Coding Day\nFriday     07-Mar-2025  RPA Heroes Day\nWednesday  12-Feb-2025  Data Science Festival\nFriday     15-Aug-2025  Data Science Festival\nMonday     17-Feb-2025  Innovation Week Start\nMonday     18-Aug-2025  Cyber Security Awareness Day\nSaturday   20-Dec-2025  Cloud Celebration\nSaturday   22-Feb-2025  Robot Appreciation Day\nWednesday  23-Apr-2025  Innovation Week Start\nWednesday  25-Jun-2025  Future of Work Day\nSaturday   27-Dec-2025  Cloud Celebration\nThursday   29-May-2025  Tech Harmony Day\nFriday     31-Oct-2025  UiPath Agent Corp Day"
+                        },
+                        {
+                          "metadata": {
+                            "source": "agentcorp_country_specific_holidays_2025.pdf",
+                            "search_id": "bf0161ec-286a-4699-ac17-30c463e16916",
+                            "reference": "https://cloud.uipath.com/d69578ec-a00a-431a-8dd9-bc1483ffa60f/e1e6fa80-fe90-4040-b5dd-f602c720076c/ecs_/v1.1/reference/IAHw4Tk4NGY2OWU0LTZiYTgtNGEyMC0zYWM3LTA4ZGY0NmQyOGVmMz8lMmY_YWdlbnRjb3JwX2NvdW50cnlfc3BlY2lmaWNfaG9saWRheXNfMjAyNS5wZGY=",
+                            "page_number": "25",
+                            "score": 0.7512950763154396
+                          },
+                          "page_content": "New Zealand\nDay        Date         Holiday\nWednesday  03-Dec-2025  UiPath Agent Corp Day\nTuesday    05-Aug-2025  National AI Day\nSunday     07-Dec-2025  UiPath Agent Corp Day\nFriday     12-Sep-2025  Tech Harmony Day\nMonday     13-Jan-2025  Data Science Festival\nSunday     13-Jul-2025  Agent Holiday\nFriday     14-Nov-2025  RPA Heroes Day\nSaturday   15-Mar-2025  National AI Day\nWednesday  16-Apr-2025  Agent Wellness Day\nSaturday   18-Oct-2025  National AI Day\nWednesday  23-Apr-2025  Automation Festival\nWednesday  23-Jul-2025  Cloud Celebration\nWednesday  25-Jun-2025  Cyber Security Awareness Day\nThursday   25-Sep-2025  Agent Wellness Day\nMonday     28-Apr-2025  Data Science Festival"
+                        },
+                        {
+                          "metadata": {
+                            "source": "agentcorp_country_specific_holidays_2025.pdf",
+                            "search_id": "bf0161ec-286a-4699-ac17-30c463e16916",
+                            "reference": "https://cloud.uipath.com/d69578ec-a00a-431a-8dd9-bc1483ffa60f/e1e6fa80-fe90-4040-b5dd-f602c720076c/ecs_/v1.1/reference/IAHw4Tk4NGY2OWU0LTZiYTgtNGEyMC0zYWM3LTA4ZGY0NmQyOGVmMz8lMmY_YWdlbnRjb3JwX2NvdW50cnlfc3BlY2lmaWNfaG9saWRheXNfMjAyNS5wZGY=",
+                            "page_number": "8",
+                            "score": 0.7464257790550289
+                          },
+                          "page_content": "Colombia\nDay        Date         Holiday\nMonday     01-Dec-2025  Agent Wellness Day\nSaturday   01-Nov-2025  Future of Work Day\nFriday     03-Oct-2025  Digital Transformation Day\nThursday   09-Oct-2025  RPA Heroes Day\nSaturday   13-Dec-2025  Automation Festival\nSunday     14-Dec-2025  UiPath Agent Corp Day\nWednesday  15-Jan-2025  Creative Coding Day\nMonday     16-Jun-2025  UiPath Agent Corp Day\nSaturday   18-Jan-2025  RPA Heroes Day\nWednesday  19-Mar-2025  UiPath Agent Corp Day\nThursday   20-Nov-2025  Robot Appreciation Day\nSaturday   26-Apr-2025  Cloud Celebration\nThursday   27-Feb-2025  RPA Heroes Day\nThursday   27-Mar-2025  National AI Day\nSaturday   28-Jun-2025  Future of Work Day"
+                        }
+                      ]
+                    },
+                    "isError": false
+                  }
+                }
+              ]
+            },
+            {
+              "role": "agent",
+              "text": "I don’t have an official UiPath U.S. holiday schedule for 2023 in the available policy documents. The retrieved holiday calendar is for 2025, so I can’t confirm the 2023 count."
+            }
+          ],
+          [
+            {
+              "role": "user",
+              "text": "i mean 2025",
+              "attachments": []
+            },
+            {
+              "role": "agent",
+              "text": "UiPath’s U.S. holiday calendar for **2025 lists 15 holidays**. "
+            }
+          ],
+          [
+            {
+              "role": "user",
+              "text": "and Australia",
+              "attachments": []
+            },
+            {
+              "role": "agent",
+              "text": "For **Australia (Brisbane)**, the 2025 UiPath holiday calendar lists **15 holidays**. "
+            }
+          ],
+          [
+            {
+              "role": "user",
+              "text": "can you list them >",
+              "attachments": []
+            },
+            {
+              "role": "agent",
+              "text": "For **Australia (Brisbane)**, the 2025 calendar lists these 15 holidays:\n\n- 12 February — Data Science Festival  \n- 17 February — Innovation Week Start  \n- 22 February — Robot Appreciation Day  \n- 7 March — RPA Heroes Day  \n- 4 April — Cyber Security Awareness Day  \n- 23 April — Innovation Week Start  \n- 29 May — Tech Harmony Day  \n- 25 June — Future of Work Day  \n- 15 August — Data Science Festival  \n- 18 August — Cyber Security Awareness Day  \n- 5 September — Creative Coding Day  \n- 31 October — UiPath Agent Corp Day  \n- 2 December — National AI Day  \n- 20 December — Cloud Celebration  \n- 27 December — Cloud Celebration"
+            }
+          ]
+        ],
+        "currentUserPrompt": {
+          "role": "user",
+          "text": "and egypt",
+          "attachments": []
+        }
+      },
+      "conversationalExpectedOutput": {
+        "agentResponse": [
+          {
+            "role": "agent",
+            "text": "",
+            "toolCalls": [
+              {
+                "name": "UiPath_HR_Document",
+                "arguments": {
+                  "query": "UiPath Egypt holiday schedule 2025 holidays list"
+                }
+              }
+            ]
+          },
+          {
+            "role": "agent",
+            "text": "I couldn’t find an **Egypt** entry in the available 2025 UiPath holiday calendar, so I can’t provide or confirm its holiday list."
+          }
+        ]
+      }
+    }
+  ],
+  "modelSettings": [],
+  "createdAt": "2026-11-25T11:09:59.611Z",
+  "updatedAt": "2026-11-25T11:45:56.912Z",
+  "agentMemoryEnabled": false,
+  "agentMemorySettings": [],
+  "lineByLineEvaluation": false
+}

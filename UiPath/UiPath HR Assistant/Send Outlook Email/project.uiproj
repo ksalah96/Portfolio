@@ -1,0 +1,6 @@
+{
+  "ProjectType": "Api",
+  "Name": "Send Outlook Email",
+  "Description": null,
+  "MainFile": "Workflow.json"
+}

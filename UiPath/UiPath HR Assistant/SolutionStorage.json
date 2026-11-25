@@ -1,0 +1,13 @@
+{
+  "SolutionId": "92e552b6-3c6f-4cc9-4887-08df4a35724a",
+  "Projects": [
+    {
+      "ProjectId": "ce27c8e1-5fe3-4366-8c71-09414810ff3d",
+      "ProjectRelativePath": "UiPath HR Assistant/project.uiproj"
+    },
+    {
+      "ProjectId": "d2d2138f-031c-49f8-9aa9-b01118e4f1c4",
+      "ProjectRelativePath": "Send Outlook Email/project.uiproj"
+    }
+  ]
+}

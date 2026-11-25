@@ -1,0 +1,18 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "92e552b6-3c6f-4cc9-4887-08df4a35724a",
+  "Projects": [
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "UiPath HR Assistant/project.uiproj",
+      "Id": "41e35b79-53a9-4bdc-86f8-7f14885aaa4a"
+    },
+    {
+      "Type": "Api",
+      "ProjectRelativePath": "Send Outlook Email/project.uiproj",
+      "Id": "5ca6697d-38cc-4d17-a7df-aaa0a3a96da3"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}

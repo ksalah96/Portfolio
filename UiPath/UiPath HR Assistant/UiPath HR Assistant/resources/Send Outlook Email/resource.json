@@ -1,0 +1,40 @@
+{
+  "$resourceType": "tool",
+  "id": "95d17b51-3472-4189-8c96-decb04ebdf04",
+  "referenceKey": "1db4b32e-16ff-46e9-976e-df8076e362aa",
+  "name": "Send Outlook Email",
+  "type": "api",
+  "description": "Send an email to the intended recipient",
+  "location": "solution",
+  "isEnabled": true,
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "Email": {
+        "type": "string",
+        "description": "email of the recipient"
+      },
+      "Subject": {
+        "type": "string",
+        "description": "the subject of the email"
+      },
+      "Body": {
+        "type": "string",
+        "description": "the body of the email"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {}
+  },
+  "settings": {},
+  "guardrail": {
+    "policies": []
+  },
+  "argumentProperties": {},
+  "properties": {
+    "processName": "Send Outlook Email",
+    "folderPath": "solution_folder"
+  }
+}

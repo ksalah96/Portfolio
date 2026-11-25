@@ -1,0 +1,415 @@
+{
+  "$resourceType": "tool",
+  "name": "Send Email",
+  "description": "Send an email message based on the input parameters",
+  "location": "external",
+  "type": "integration",
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "saveAsDraft": {
+        "type": "boolean",
+        "title": "Save as draft",
+        "description": "Send the email instead of saving it as a draft."
+      },
+      "includeMessageDetails": {
+        "type": "boolean",
+        "title": "Include message details",
+        "description": "Return identifiers for the sent message."
+      },
+      "message": {
+        "type": "object",
+        "properties": {
+          "importance": {
+            "type": "string",
+            "title": "Importance",
+            "description": "The importance of the email.",
+            "oneOf": [
+              {
+                "const": "high",
+                "title": "High"
+              },
+              {
+                "const": "normal",
+                "title": "Normal"
+              },
+              {
+                "const": "low",
+                "title": "Low"
+              }
+            ],
+            "enum": [
+              "high",
+              "normal",
+              "low"
+            ]
+          },
+          "ccRecipients": {
+            "type": "string",
+            "title": "CC",
+            "description": "The secondary recipients, separated by comma (,)."
+          },
+          "body": {
+            "type": "object",
+            "properties": {
+              "contentType": {
+                "type": "string",
+                "title": "Message body content type",
+                "description": "The email body format, such as plain text or HTML."
+              },
+              "content": {
+                "type": "string",
+                "title": "Body",
+                "description": "The body of the email."
+              }
+            }
+          },
+          "bccRecipients": {
+            "type": "string",
+            "title": "BCC",
+            "description": "The hidden recipients, separated by comma (,)."
+          },
+          "toRecipients": {
+            "type": "string",
+            "title": "To",
+            "description": "The main recipients of the email, separated by comma(,)."
+          },
+          "subject": {
+            "type": "string",
+            "title": "Subject",
+            "description": "The subject of the email."
+          },
+          "replyTo": {
+            "type": "string",
+            "title": "Reply to",
+            "description": "The reply-to addresses, separated by comma (,)."
+          }
+        }
+      },
+      "saveToSentItems": {
+        "type": "boolean",
+        "title": "Save to sent items",
+        "description": "Indicates if the email should be saved in the sent items folder."
+      }
+    },
+    "additionalProperties": false,
+    "required": [
+      "message"
+    ]
+  },
+  "outputSchema": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "title": "Status",
+        "type": "string"
+      },
+      "id": {
+        "title": "Message ID",
+        "type": "string",
+        "description": "A unique identifier for the sent email or saved draft."
+      },
+      "conversationId": {
+        "title": "Conversation ID",
+        "type": "string",
+        "description": "Unique identifier for the email conversation thread. Use this with the List Emails / Get Newest Email Conversation ID filter to track incoming replies."
+      },
+      "internetMessageId": {
+        "title": "Internet message ID",
+        "type": "string",
+        "description": "A unique identifier for the email message on the internet."
+      }
+    },
+    "definitions": {}
+  },
+  "settings": {},
+  "properties": {
+    "toolPath": "/hubs/productivity/send-mail-v2",
+    "objectName": "send-mail-v2",
+    "toolDisplayName": "Send Email",
+    "toolDescription": "Send an email message based on the input parameters",
+    "method": "POST",
+    "connection": {
+      "id": "bb9ae343-e8ee-4481-8acc-6d1ad970a035",
+      "name": "Microsoft Outlook 365",
+      "elementInstanceId": 823949,
+      "apiBaseUri": "",
+      "state": "enabled",
+      "isDefault": false,
+      "connector": {
+        "key": "uipath-microsoft-outlook365",
+        "name": "Microsoft Outlook 365",
+        "image": "https://cloud.uipath.com/salahadyndvi/DefaultTenant/elements_/v3/element/elements/uipath-microsoft-outlook365/image",
+        "enabled": true
+      },
+      "folder": {
+        "key": "08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+        "path": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be"
+      },
+      "solutionProperties": {
+        "resourceKey": "bb9ae343-e8ee-4481-8acc-6d1ad970a035"
+      }
+    },
+    "parameters": [
+      {
+        "name": "saveAsDraft",
+        "displayName": "Save as draft",
+        "type": "boolean",
+        "fieldLocation": "query",
+        "value": false,
+        "description": "Send the email instead of saving it as a draft.",
+        "position": "primary",
+        "sortOrder": 1,
+        "required": false,
+        "fieldVariant": "static",
+        "dynamic": true,
+        "isCascading": false,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.toRecipients",
+        "displayName": "To",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The main recipients of the email, separated by comma(,).",
+        "position": "primary",
+        "sortOrder": 2,
+        "required": true,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.subject",
+        "displayName": "Subject",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The subject of the email.",
+        "position": "primary",
+        "sortOrder": 3,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.body.content",
+        "displayName": "Body",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The body of the email.",
+        "componentType": "RichTextEditorHTML",
+        "position": "primary",
+        "sortOrder": 4,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "file",
+        "displayName": "Attachment",
+        "type": "file",
+        "fieldLocation": "multipart",
+        "value": "{{prompt}}",
+        "description": "The file to attach to the email",
+        "position": "primary",
+        "sortOrder": 5,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "dynamic": true,
+        "isCascading": false,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.replyTo",
+        "displayName": "Reply to",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The reply-to addresses, separated by comma (,).",
+        "position": "secondary",
+        "sortOrder": 6,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "includeMessageDetails",
+        "displayName": "Include message details",
+        "type": "boolean",
+        "fieldLocation": "query",
+        "value": true,
+        "description": "Return identifiers for the sent message.",
+        "position": "primary",
+        "sortOrder": 6,
+        "required": false,
+        "fieldVariant": "static",
+        "dynamic": true,
+        "isCascading": false,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.importance",
+        "displayName": "Importance",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The importance of the email.",
+        "position": "secondary",
+        "sortOrder": 7,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": [
+          {
+            "name": "High",
+            "value": "high"
+          },
+          {
+            "name": "Normal",
+            "value": "normal"
+          },
+          {
+            "name": "Low",
+            "value": "low"
+          }
+        ],
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.ccRecipients",
+        "displayName": "CC",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The secondary recipients, separated by comma (,).",
+        "position": "secondary",
+        "sortOrder": 8,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.bccRecipients",
+        "displayName": "BCC",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The hidden recipients, separated by comma (,).",
+        "position": "secondary",
+        "sortOrder": 9,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "message.body.contentType",
+        "displayName": "Message body content type",
+        "type": "string",
+        "fieldLocation": "body",
+        "value": "{{prompt}}",
+        "description": "The email body format, such as plain text or HTML.",
+        "position": "secondary",
+        "sortOrder": 11,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "saveToSentItems",
+        "displayName": "Save to sent items",
+        "type": "boolean",
+        "fieldLocation": "body",
+        "value": true,
+        "description": "Indicates if the email should be saved in the sent items folder.",
+        "position": "secondary",
+        "sortOrder": 12,
+        "required": false,
+        "fieldVariant": "static",
+        "isCascading": false,
+        "dynamic": true,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      },
+      {
+        "name": "body",
+        "displayName": "Body",
+        "type": "string",
+        "fieldLocation": "multipart",
+        "value": "{{prompt}}",
+        "description": "The object body",
+        "position": "secondary",
+        "sortOrder": 13,
+        "required": false,
+        "fieldVariant": "dynamic",
+        "dynamic": true,
+        "isCascading": false,
+        "enumValues": null,
+        "loadReferenceOptionsByDefault": null,
+        "dynamicBehavior": [],
+        "reference": null
+      }
+    ],
+    "bodyStructure": {
+      "contentType": "json"
+    }
+  },
+  "guardrail": {
+    "policies": []
+  },
+  "iconUrl": "https://cloud.uipath.com/salahadyndvi/DefaultTenant/elements_/v3/element/elements/uipath-microsoft-outlook365/image",
+  "id": "e7f93c2c-0d7b-4f40-8ad8-3c6e7b6f3b9a",
+  "isPreview": false,
+  "isEnabled": true
+}

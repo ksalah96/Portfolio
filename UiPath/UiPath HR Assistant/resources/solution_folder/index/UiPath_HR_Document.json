@@ -1,0 +1,38 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "UiPath HR Document",
+    "kind": "index",
+    "apiVersion": "ecs.uipath.com/v2",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "UiPath HR Document",
+        "kind": "Bucket"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "name": "UiPath HR Document",
+      "description": "",
+      "storageBucketReference": {
+        "name": "UiPath HR Document",
+        "key": "dd5bc1d7-d2f2-4f83-b0e9-beb8a76d2e66",
+        "folderKey": "66595d19-7626-4dc4-a143-9bff2bc102c0"
+      },
+      "fileNameGlob": "All",
+      "dataSourceType": "StorageBucket",
+      "includeSubfolders": true,
+      "ingestionType": "Basic",
+      "encrypted": false
+    },
+    "locks": [],
+    "key": "0b6e1718-9040-457a-993d-08df46d28ef2"
+  }
+}

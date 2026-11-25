@@ -1,0 +1,36 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "resource": "process",
+      "key": "Send Outlook Email",
+      "value": {
+        "name": {
+          "defaultValue": "Send Outlook Email",
+          "isExpression": false,
+          "displayName": "Process name"
+        }
+      },
+      "metadata": {
+        "subType": "api",
+        "bindingsVersion": "2.2",
+        "solutionsSupport": "true"
+      }
+    },
+    {
+      "resource": "index",
+      "key": "UiPath HR Document",
+      "value": {
+        "name": {
+          "defaultValue": "UiPath HR Document",
+          "isExpression": false,
+          "displayName": "Index Name"
+        }
+      },
+      "metadata": {
+        "bindingsVersion": "2.2",
+        "solutionsSupport": "true"
+      }
+    }
+  ]
+}
