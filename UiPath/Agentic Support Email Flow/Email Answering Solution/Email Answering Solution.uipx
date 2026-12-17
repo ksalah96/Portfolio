@@ -1,0 +1,14 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "e20a2fe9-e7f2-496b-dbbe-08df5b6911d2",
+  "SolutionName": "Email Answering Solution",
+  "Projects": [
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Email Answering Agent/project.uiproj",
+      "Id": "4ca7878a-4703-4d4a-b3c4-2f06e0fea482"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}

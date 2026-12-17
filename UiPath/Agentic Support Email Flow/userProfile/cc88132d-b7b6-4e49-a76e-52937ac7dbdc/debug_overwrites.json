@@ -1,0 +1,49 @@
+{
+  "docVersion": "1.0.0",
+  "tenants": [
+    {
+      "tenantKey": "e1e6fa80-fe90-4040-b5dd-f602c720076c",
+      "resources": [
+        {
+          "solutionResourceKey": "17dc0ccc-338f-4ab0-b763-3dd8f28f1a7e",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "17dc0ccc-338f-4ab0-b763-3dd8f28f1a7e",
+            "resourceName": "Get.Email",
+            "folderKey": "08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "type": "Reference",
+            "kind": "process"
+          }
+        },
+        {
+          "solutionResourceKey": "d3af8061-860e-4da5-ba5d-2fd4c3503586",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "d3af8061-860e-4da5-ba5d-2fd4c3503586",
+            "resourceName": "Email Answering Agent",
+            "folderKey": "ba2e65ac-9334-4598-baea-37a516865bdf",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace/Email Answering Solution",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be.ba2e65ac-9334-4598-baea-37a516865bdf",
+            "type": "Reference",
+            "kind": "process"
+          }
+        },
+        {
+          "solutionResourceKey": "c9c17374-6905-4327-98aa-23e40ebaba2f",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "c9c17374-6905-4327-98aa-23e40ebaba2f",
+            "resourceName": "Human.Mail.Response",
+            "folderKey": "08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "type": "Reference",
+            "kind": "process"
+          }
+        }
+      ]
+    }
+  ]
+}

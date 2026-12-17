@@ -1,6 +1,0 @@
-{
-  "Name": "Extract Invoice Details",
-  "ProjectType": "Process",
-  "Description": "Blank Process",
-  "MainFile": "Main.xaml"
-}

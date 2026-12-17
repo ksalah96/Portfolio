@@ -1,0 +1,21 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/operate",
+  "contentType": "Process",
+  "projectId": "f3c2c743-629c-4867-8fa0-acf0da736d56",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Mail.Activities": "[2.13.11]",
+    "UiPath.System.Activities.Runtime": "[26.10.2]"
+  },
+  "targetFramework": "Windows",
+  "dotNetVersion": "net10.0",
+  "runtimeOptions": {
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "robotVersion": "27.0.208"
+  },
+  "designOptions": {
+    "projectProfile": "Development",
+    "fileInfoCollection": []
+  }
+}

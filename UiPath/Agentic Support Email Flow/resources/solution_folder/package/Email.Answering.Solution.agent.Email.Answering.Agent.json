@@ -1,0 +1,33 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Email.Answering.Solution.agent.Email.Answering.Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [
+      {
+        "name": "Email.Answering.Solution.agent.Email.Answering.Agent.1.0.0.nupkg",
+        "kind": "Package",
+        "version": "1.0.0",
+        "url": "https://cloud.uipath.com/d69578ec-a00a-431a-8dd9-bc1483ffa60f/e1e6fa80-fe90-4040-b5dd-f602c720076c/orchestrator_/odata/Processes/UiPath.Server.Configuration.OData.DownloadPackage(key=\u0027Email.Answering.Solution.agent.Email.Answering.Agent:1.0.0\u0027)?feedId=ad107e14-21fd-4c9a-8789-99cabe6c4ef7",
+        "key": "Email.Answering.Solution.agent.Email.Answering.Agent_1.0.0"
+      }
+    ],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": "Email.Answering.Solution.agent.Email.Answering.Agent.1.0.0.nupkg",
+      "fileReference": "Email.Answering.Solution.agent.Email.Answering.Agent_1.0.0",
+      "name": "Email.Answering.Solution.agent.Email.Answering.Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "Email.Answering.Solution.agent.Email.Answering.Agent:1.0.0"
+  }
+}

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="x-uipath-initial-diagram" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="UiPath Studio Web (https://uipath.com)" exporterVersion="ec8d3fad">
+  <bpmn:process id="Process_1" name="Process" isExecutable="false">
+    <bpmn:extensionElements>
+      <uipath:variables version="v1">
+        <uipath:inputOutput id="error" name="Error" type="jsonSchema" elementId="Activity_NbATOs"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="outMoreEmails" name="out_MoreEmails" type="boolean" elementId="Activity_NbATOs" />
+        <uipath:inputOutput id="outEmailBody" name="out_EmailBody" type="string" elementId="Activity_NbATOs" />
+        <uipath:inputOutput id="error2" name="Error" type="jsonSchema" elementId="Activity_qzBTgd"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="response" name="Response" type="string" elementId="Activity_qzBTgd" />
+        <uipath:inputOutput id="error3" name="Error" type="jsonSchema" elementId="Activity_0TPHlB"><![CDATA[{"type":"object","properties":{"code":{"type":"string"},"message":{"type":"string"},"detail":{"type":"string"},"category":{"type":"string"},"status":{"type":"number"},"element":{"type":"string"}}}]]></uipath:inputOutput>
+        <uipath:inputOutput id="outResponse" name="out_Response" type="string" elementId="Activity_0TPHlB" />
+      </uipath:variables>
+      <uipath:bindings version="v1">
+        <uipath:binding id="bnrP0Hr3R" name="folderPath" type="string" resource="process" resourceKey="Get.Email" propertyAttribute="folderPath" />
+        <uipath:binding id="bQmujSaLV" name="name" type="string" default="Get.Email" resource="process" resourceKey="Get.Email" propertyAttribute="name" />
+        <uipath:binding id="bMVy1S5mK" name="folderPath" type="string" resource="process" resourceSubType="Agent" resourceKey="Email Answering Agent" propertyAttribute="folderPath" />
+        <uipath:binding id="bXmscyG09" name="name" type="string" default="Email Answering Agent" resource="process" resourceSubType="Agent" resourceKey="Email Answering Agent" propertyAttribute="name" />
+        <uipath:binding id="bFKmVBBua" name="folderPath" type="string" resource="process" resourceKey="Human.Mail.Response" propertyAttribute="folderPath" />
+        <uipath:binding id="biLb1BftN" name="name" type="string" default="Human.Mail.Response" resource="process" resourceKey="Human.Mail.Response" propertyAttribute="name" />
+      </uipath:bindings>
+      <uipath:migrationVersion version="23" />
+      <uipath:intsvcActivityConfig version="v2" />
+      <uipath:maestroEngineVersion version="v2" />
+    </bpmn:extensionElements>
+    <bpmn:startEvent id="Event_start" name="Start event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="580dbbec-b08d-405b-bac6-a3063a2e307d" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_Event_start-Activity_NbATOs</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:serviceTask id="Activity_NbATOs" name="Get Emails">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">rpa</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bQmujSaLV" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bnrP0Hr3R" />
+            <uipath:input name="_label" type="string" value="Get.Email" />
+          </uipath:context>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error" />
+          <uipath:output name="out_MoreEmails" type="boolean" source="=out_MoreEmails" var="outMoreEmails" />
+          <uipath:output name="out_EmailBody" type="string" source="=out_EmailBody" var="outEmailBody" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Event_start-Activity_NbATOs</bpmn:incoming>
+      <bpmn:incoming>edge_qZQbCY</bpmn:incoming>
+      <bpmn:incoming>edge_AmPc3P</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_NbATOs-Activity_qzBTgd</bpmn:outgoing>
+      <bpmn:outgoing>edge_Activity_NbATOs-Event_e15lM3</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:serviceTask id="Activity_qzBTgd" name="Email Answering Agent">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">agent</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartAgentJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.bXmscyG09" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bMVy1S5mK" />
+            <uipath:input name="_label" type="string" value="Email Answering Agent" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"Body":{"type":"string","title":"Body"}},"required":["Body"]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"Body":"=js:vars.outEmailBody"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error2" />
+          <uipath:output name="Response" type="string" description="Output content" source="=Response" var="response" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Activity_NbATOs-Activity_qzBTgd</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_qzBTgd-Gateway_sjEeds</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:endEvent id="Event_e15lM3">
+      <bpmn:incoming>edge_Activity_NbATOs-Event_e15lM3</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:exclusiveGateway id="Gateway_sjEeds" name="Human or not?" default="edge_AmPc3P">
+      <bpmn:incoming>edge_Activity_qzBTgd-Gateway_sjEeds</bpmn:incoming>
+      <bpmn:outgoing>edge_Gateway_sjEeds-Activity_0TPHlB</bpmn:outgoing>
+      <bpmn:outgoing>edge_AmPc3P</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:serviceTask id="Activity_0TPHlB" name="Human in the loop">
+      <bpmn:extensionElements>
+        <uipath:tags>
+          <uipath:tag key="caseTaskType">rpa</uipath:tag>
+        </uipath:tags>
+        <uipath:activity version="v1">
+          <uipath:type value="Orchestrator.StartJob" version="v2" />
+          <uipath:context>
+            <uipath:input name="name" type="string" value="=bindings.biLb1BftN" />
+            <uipath:input name="folderPath" type="string" value="=bindings.bFKmVBBua" />
+            <uipath:input name="_label" type="string" value="Human.Mail.Response" />
+            <uipath:inputSchema type="jsonSchema"><![CDATA[{"$schema":"http://json-schema.org/draft-07/schema#","type":"object","properties":{"in_EmailBody":{"type":"string","title":"in_EmailBody"}},"required":[]}]]></uipath:inputSchema>
+          </uipath:context>
+          <uipath:input name="JobArguments" type="json" target="bodyField"><![CDATA[{"in_EmailBody":"=js:vars.outEmailBody"}]]></uipath:input>
+          <uipath:output name="Error" type="jsonSchema" source="=Error" var="error3" />
+          <uipath:output name="out_Response" type="string" source="=out_Response" var="outResponse" />
+        </uipath:activity>
+      </bpmn:extensionElements>
+      <bpmn:incoming>edge_Gateway_sjEeds-Activity_0TPHlB</bpmn:incoming>
+      <bpmn:outgoing>edge_qZQbCY</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sequenceFlow id="edge_Event_start-Activity_NbATOs" sourceRef="Event_start" targetRef="Activity_NbATOs" />
+    <bpmn:sequenceFlow id="edge_Activity_NbATOs-Activity_qzBTgd" name="TRUE" sourceRef="Activity_NbATOs" targetRef="Activity_qzBTgd">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=vars.outMoreEmails</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="edge_Activity_NbATOs-Event_e15lM3" name="FALSE" sourceRef="Activity_NbATOs" targetRef="Event_e15lM3">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=vars.outMoreEmails == false</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="edge_Activity_qzBTgd-Gateway_sjEeds" sourceRef="Activity_qzBTgd" targetRef="Gateway_sjEeds" />
+    <bpmn:sequenceFlow id="edge_Gateway_sjEeds-Activity_0TPHlB" name="Human" sourceRef="Gateway_sjEeds" targetRef="Activity_0TPHlB">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression">=vars.response == "HUMAN"</bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="edge_qZQbCY" sourceRef="Activity_0TPHlB" targetRef="Activity_NbATOs" />
+    <bpmn:sequenceFlow id="edge_AmPc3P" sourceRef="Gateway_sjEeds" targetRef="Activity_NbATOs" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Event_start" bpmnElement="Event_start">
+        <dc:Bounds x="252" y="214" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="252" y="255" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_qZQbCY" bpmnElement="edge_qZQbCY">
+        <di:waypoint x="974" y="192" />
+        <di:waypoint x="974" y="172" />
+        <di:waypoint x="388" y="172" />
+        <di:waypoint x="388" y="192" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Activity_NbATOs" bpmnElement="Activity_NbATOs">
+        <dc:Bounds x="338" y="192" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="338" y="277" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_AmPc3P" bpmnElement="edge_AmPc3P">
+        <di:waypoint x="756" y="207" />
+        <di:waypoint x="756" y="172" />
+        <di:waypoint x="388" y="172" />
+        <di:waypoint x="388" y="192" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Activity_qzBTgd" bpmnElement="Activity_qzBTgd">
+        <dc:Bounds x="581" y="192" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="581" y="277" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_e15lM3" bpmnElement="Event_e15lM3">
+        <dc:Bounds x="581" y="322" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="581" y="363" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_NbATOs-Activity_qzBTgd" bpmnElement="edge_Activity_NbATOs-Activity_qzBTgd">
+        <di:waypoint x="438" y="232" />
+        <di:waypoint x="581" y="232" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_NbATOs-Event_e15lM3" bpmnElement="edge_Activity_NbATOs-Event_e15lM3">
+        <di:waypoint x="438" y="232" />
+        <di:waypoint x="462" y="232" />
+        <di:waypoint x="462" y="340" />
+        <di:waypoint x="581" y="340" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="S_Gateway_sjEeds" bpmnElement="Gateway_sjEeds">
+        <dc:Bounds x="731" y="207" width="50" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="731" y="262" width="50" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_0TPHlB" bpmnElement="Activity_0TPHlB">
+        <dc:Bounds x="924" y="192" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="924" y="277" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Gateway_sjEeds-Activity_0TPHlB" bpmnElement="edge_Gateway_sjEeds-Activity_0TPHlB">
+        <di:waypoint x="781" y="232" />
+        <di:waypoint x="924" y="232" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Event_start-Activity_NbATOs" bpmnElement="edge_Event_start-Activity_NbATOs">
+        <di:waypoint x="288" y="232" />
+        <di:waypoint x="338" y="232" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_qzBTgd-Gateway_sjEeds" bpmnElement="edge_Activity_qzBTgd-Gateway_sjEeds">
+        <di:waypoint x="681" y="232" />
+        <di:waypoint x="731" y="232" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

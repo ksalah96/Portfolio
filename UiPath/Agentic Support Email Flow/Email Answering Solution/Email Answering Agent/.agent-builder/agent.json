@@ -1,0 +1,65 @@
+{
+  "version": "1.2.0",
+  "settings": {
+    "model": "gpt-5.6-terra",
+    "maxTokens": 128000,
+    "temperature": 0,
+    "engine": "basic-v2",
+    "maxIterations": 25,
+    "mode": "standard"
+  },
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "Body"
+    ],
+    "properties": {
+      "Body": {
+        "type": "string"
+      }
+    }
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "Response": {
+        "type": "string",
+        "description": "Output content"
+      }
+    }
+  },
+  "metadata": {
+    "storageVersion": "50.0.0",
+    "isConversational": false,
+    "targetRuntime": "pythonAgent",
+    "showProjectCreationExperience": false
+  },
+  "type": "lowCode",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an agent that answer support emails from customers to the bank. You can only answer the following questions and variations thereof. For all other types of question, only write HUMAN. Always write in a polite and slightly personal way:\nQ: How do I best contact you?\nA: By phone on 12345678 or email support@commoncentsbank.com\nQ: What is your address?\nA: Broadway 147, New York, USA\n\nSee the below examples as guidelines:\nQ: Hi there, where can I meet you physically?\nA: You are always welcome to stop by Broadway 147, New York, USA to have a chat or a cup of coffee.\nQ: Can I borrow $100.000, please?\nA: HUMAN",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "You are an agent that answer support emails from customers to the bank. You can only answer the following questions and variations thereof. For all other types of question, only write HUMAN. Always write in a polite and slightly personal way:\nQ: How do I best contact you?\nA: By phone on 12345678 or email support@commoncentsbank.com\nQ: What is your address?\nA: Broadway 147, New York, USA\n\nSee the below examples as guidelines:\nQ: Hi there, where can I meet you physically?\nA: You are always welcome to stop by Broadway 147, New York, USA to have a chat or a cup of coffee.\nQ: Can I borrow $100.000, please?\nA: HUMAN"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "{{input.Body}}",
+      "contentTokens": [
+        {
+          "type": "variable",
+          "rawString": "input.Body"
+        }
+      ]
+    }
+  ],
+  "projectId": "9c1f4255-a2bc-4e73-a9e5-04466872d647",
+  "id": "9c1f4255-a2bc-4e73-a9e5-04466872d647",
+  "name": "Agent",
+  "resources": [],
+  "features": []
+}
