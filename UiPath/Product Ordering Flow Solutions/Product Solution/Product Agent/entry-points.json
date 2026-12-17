@@ -1,0 +1,40 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "$id": "entry-points.json",
+  "entryPoints": [
+    {
+      "filePath": "/content/agent.json",
+      "uniqueId": "14118120-4397-450b-8936-e8d5b7609d52",
+      "type": "agent",
+      "input": {
+        "type": "object",
+        "properties": {
+          "OrderRequest": {
+            "type": "string",
+            "description": "The user's request describing the product to order and the requested quantity."
+          }
+        },
+        "required": [
+          "OrderRequest"
+        ]
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "ProductName": {
+            "type": "string",
+            "description": "The product name requested by the user, including meaningful variant, model, or size details when stated. Return an empty string if the product is missing or ambiguous."
+          },
+          "Quantity": {
+            "type": "integer",
+            "description": "The whole-number quantity requested by the user. Convert clearly stated number words to an integer. Return 0 if the quantity is missing or ambiguous."
+          }
+        },
+        "required": [
+          "ProductName",
+          "Quantity"
+        ]
+      }
+    }
+  ]
+}

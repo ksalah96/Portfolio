@@ -1,0 +1,56 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "ProductInfo API Workflow",
+    "kind": "process",
+    "type": "api",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Product.Solution.api.ProductInfo.API.Workflow",
+        "kind": "Package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Api",
+      "name": "ProductInfo API Workflow",
+      "description": null,
+      "package": {
+        "name": "Product.Solution.api.ProductInfo.API.Workflow",
+        "key": "Product.Solution.api.ProductInfo.API.Workflow:1.0.0"
+      },
+      "packageName": "Product.Solution.api.ProductInfo.API.Workflow",
+      "packageVersion": "1.0.0",
+      "entryPointUniqueId": "11e02508-221a-452c-9946-6c5be6b964e9",
+      "entryPointName": "content/Workflow.json",
+      "inputArguments": null,
+      "inputArgumentsSchema": null,
+      "outputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022properties\u0022: {\n    \u0022Product\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    }\n  },\n  \u0022title\u0022: \u0022Inputs\u0022,\n  \u0022required\u0022: [\n    \u0022Product\u0022\n  ]\n}",
+      "outputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022properties\u0022: {\n    \u0022Title\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    },\n    \u0022Price\u0022: {\n      \u0022type\u0022: \u0022string\u0022\n    }\n  },\n  \u0022title\u0022: \u0022Outputs\u0022,\n  \u0022required\u0022: [\n    \u0022Title\u0022,\n    \u0022Price\u0022\n  ]\n}",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": "[{\u0022UniqueId\u0022:\u002211e02508-221a-452c-9946-6c5be6b964e9\u0022,\u0022Path\u0022:\u0022content/Workflow.json\u0022,\u0022DisplayName\u0022:null,\u0022InputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022Product\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    }\\n  },\\n  \\\u0022title\\\u0022: \\\u0022Inputs\\\u0022,\\n  \\\u0022required\\\u0022: [\\n    \\\u0022Product\\\u0022\\n  ]\\n}\u0022,\u0022OutputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022Title\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    },\\n    \\\u0022Price\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n    }\\n  },\\n  \\\u0022title\\\u0022: \\\u0022Outputs\\\u0022,\\n  \\\u0022required\\\u0022: [\\n    \\\u0022Title\\\u0022,\\n    \\\u0022Price\\\u0022\\n  ]\\n}\u0022,\u0022Type\u0022:6,\u0022TargetRuntime\u0022:null,\u0022ContentRoot\u0022:null,\u0022DataVariation\u0022:null,\u0022Id\u0022:7063418}]",
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "ac8848f2-2b47-46b9-a5b8-ad2e4391cdba"
+  }
+}

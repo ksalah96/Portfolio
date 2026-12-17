@@ -1,0 +1,33 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Product.Order.Registrations",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [
+      {
+        "name": "Product.Order.Registrations.1.0.1.nupkg",
+        "kind": "Package",
+        "version": "1.0.1",
+        "url": "https://cloud.uipath.com/d69578ec-a00a-431a-8dd9-bc1483ffa60f/e1e6fa80-fe90-4040-b5dd-f602c720076c/orchestrator_/odata/Processes/UiPath.Server.Configuration.OData.DownloadPackage(key=\u0027Product.Order.Registrations:1.0.1\u0027)?feedId=ad107e14-21fd-4c9a-8789-99cabe6c4ef7",
+        "key": "Product.Order.Registrations_1.0.1"
+      }
+    ],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": "Product.Order.Registrations.1.0.1.nupkg",
+      "fileReference": "Product.Order.Registrations_1.0.1",
+      "name": "Product.Order.Registrations",
+      "description": null
+    },
+    "locks": [],
+    "key": "Product.Order.Registrations:1.0.1"
+  }
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZeeSX6Okok2Cj5ZHMwTFOw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="andersjensen.org/demo/uipath-complete-guide" DesignTimeRectangle="525, 518, 318, 42" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='gate-password' tag='INPUT' type='password' class='mb-2 w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm text-gray-900 placeholder:text-gray-600 focus:border-gray-900 focus:outline-none' placeholder='Password' aaname='Password' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="25c25560-5b36-4780-8987-d8c6ec4b9672" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiPath Complete Guide | Demo | andersjensenorg' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="525, 448, 318, 46" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='P' type='' class='mb-6 text-sm leading-relaxed text-gray-500' aaname='This demo is part of our hands-on AI &amp;amp; automation training.' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='This demo is part of our hands-on AI &amp;amp; automation training.' /&gt;" Guid="d62651d3-0a5e-4108-9618-75c2ef9ed845" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cfd9b01ca68d62c1916006e97962fc39.jpg" xmlns="">0RSOVeUnj7UK8IeExXGIQOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

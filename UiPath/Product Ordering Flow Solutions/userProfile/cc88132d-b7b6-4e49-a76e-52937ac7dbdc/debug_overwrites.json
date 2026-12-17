@@ -1,0 +1,49 @@
+{
+  "docVersion": "1.0.0",
+  "tenants": [
+    {
+      "tenantKey": "e1e6fa80-fe90-4040-b5dd-f602c720076c",
+      "resources": [
+        {
+          "solutionResourceKey": "42856c8c-a69a-4fde-b461-6573c650aa98",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "42856c8c-a69a-4fde-b461-6573c650aa98",
+            "resourceName": "Product Agent",
+            "folderKey": "82120615-8d55-4a1f-95ff-7bc045526c5f",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace/Product Solution",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be.82120615-8d55-4a1f-95ff-7bc045526c5f",
+            "type": "Reference",
+            "kind": "process"
+          }
+        },
+        {
+          "solutionResourceKey": "ac8848f2-2b47-46b9-a5b8-ad2e4391cdba",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "ac8848f2-2b47-46b9-a5b8-ad2e4391cdba",
+            "resourceName": "ProductInfo API Workflow",
+            "folderKey": "82120615-8d55-4a1f-95ff-7bc045526c5f",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace/Product Solution",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be.82120615-8d55-4a1f-95ff-7bc045526c5f",
+            "type": "Reference",
+            "kind": "process"
+          }
+        },
+        {
+          "solutionResourceKey": "45b45ad1-3495-43af-927b-0834b77dcc3a",
+          "reprovisioningIndex": 0,
+          "overwrite": {
+            "resourceKey": "45b45ad1-3495-43af-927b-0834b77dcc3a",
+            "resourceName": "Product.Order.Registrations",
+            "folderKey": "08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "folderFullyQualifiedName": "k.salah0610@gmail.com\u0027s workspace",
+            "folderPath": "bb0feb77-6342-4eac-9efe-f245ce2e52b8.08b944b0-ac1a-4e9b-8c55-263dcf7737be",
+            "type": "Reference",
+            "kind": "process"
+          }
+        }
+      ]
+    }
+  ]
+}

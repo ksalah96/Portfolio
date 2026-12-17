@@ -1,0 +1,45 @@
+{
+  "DisplayName": "Main",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_Quentity",
+      "DisplayName": "in_Quentity",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "\"3\"",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_Price",
+      "DisplayName": "in_Price",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "\"345\"",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_Title",
+      "DisplayName": "in_Title",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "\"Iphone 11\"",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

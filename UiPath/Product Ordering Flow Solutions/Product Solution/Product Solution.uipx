@@ -1,0 +1,19 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "a6151105-8fb6-4014-f16d-08df5b6911d2",
+  "SolutionName": "Product Solution",
+  "Projects": [
+    {
+      "Type": "Api",
+      "ProjectRelativePath": "ProductInfo API Workflow/project.uiproj",
+      "Id": "0c924898-7912-49f4-ae49-3369b68fc272"
+    },
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Product Agent/project.uiproj",
+      "Id": "7328928b-0ab7-44ac-8cc1-42a938a56bb3"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}

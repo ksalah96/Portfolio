@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="4p9Jh9oUDEeFOuHUvyMpWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="andersjensen.org/demo/uipath-complete-guide" DesignTimeRectangle="525, 568, 318, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="60485101-ebf1-4660-b975-fad080f0ee03" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiPath Complete Guide | Demo | andersjensenorg' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ee376ae228ca46b51d8f6be0d8044b9f.jpg" xmlns="">0SHLDu-0HGUWsFwzs0vV6Zg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

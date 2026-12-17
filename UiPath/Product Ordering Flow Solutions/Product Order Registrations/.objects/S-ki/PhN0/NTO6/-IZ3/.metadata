@@ -1,0 +1,14 @@
+﻿{
+  "Name": "UiPath Complete Guide T…",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "-IZ3VNEjukCrVxWNluselw",
+  "Reference": "eky7mTqcMEmAm_0Wsh-gcw/-IZ3VNEjukCrVxWNluselw",
+  "ParentRef": "eky7mTqcMEmAm_0Wsh-gcw/NTO6nDEAdkCwRY0yxtkfeQ",
+  "Created": "2026-12-17T14:02:25.467571Z",
+  "Updated": "2026-12-17T14:02:25.467571Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

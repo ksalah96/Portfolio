@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="Qf4MLm5WkUKa_FIOTz3M_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1382, 744" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAALPSURBVFhHvZddaJJRGMe96MLRx8qiD9rQTUZ3MlLYdLPahUUfd4EXkV1q7KrWUhbdhowgKELrbjdaVNCVRjddSSOCYDd1V+E+NE2n22QjbKfzvLyKR//n9XXkHviB/J9znud9n+ec43sMDebkvOF84yx3Ecrh5Qh2h4MGdxPKqRg9DRqwG1DVlZIg525AuaFDisPhyIXD4TUZVqs1i+ZJoPUGHVLS6XSVaVgqldpC8zSAIsTj8eTVPJpmMplW0HwJUITE4/GKmkPTqBVovgQotsDfKlMqlbbVHJrWYRug2ILf719V4+syaheKA4BiC/RWamzBEonEpvpTsGg0uo7iAKAoQFtLjStYLBarkB/tjHK5/Lc5jgQoCsjKz/Ui+WnRqZJgOtsARQHZ3q9tN9n2pPY0xwJAsQ6dfGo8wZLJpBBc1gYdZwIU68j2fq38NSKRyIbqEiwUCpUaxwGgWEdW/uYzX9YGHWcCFBW8Xm9BjSOYLKjsoGrTBigq6C1/DVkb2hzNUKzvfXorWs3BYLBEFSFd9kak06KldtB4mkfzqY1ovAoUldVPgXSs4rYEAoGixncCFCG2fcdyd/vdmv90E4cm9P4H1IAixN3bl/8xcpvNn75VfTrkq0yevFi6fvx80XficnF2aGY9Ofxqq3juNxvoGezkqwiKELNxf/b7yCT7OTrD0s5ZtuR6xlbGXrDMeJL9cn9k+TNf2cLoJ61+I6AoZcHu235vu/Fn7pRvc9H1mC2PzfEHeMuy4x9Yzv2F3R+Y7uRjhICilEsmS8FsPKCU+MHg1Y0l13NehZf8Id6xe5abnSYnoKiLUP+FtUXXE/bZ8ah69uBwp4uvxs6vYteO2lfTzofsyhF7Afl1svOLSe+ensy8fbpqMR7uZNU38pqjXI+QUxdmnty2ty+HfDqoX1KnOGhAN6GcgtHTUEnQ4P8FrTfKoVxKDQaD4R+GItCFEOw7wgAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='UiPath Complete Guide | Demo | andersjensenorg' /&gt;" Url="https://www.andersjensen.org/demo/uipath-complete-guide/" Version="V3">
+      <TargetApp.SapInfo>
+        <SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+      </TargetApp.SapInfo>
+      <imageRef attrName="InformativeScreenshot" originalValue="4357a7cfe58d0532c396c37c67da5af4.jpg" xmlns="">0J4EMq6gDbEuImuXdQlV-9Q</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">DebuggerApi</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

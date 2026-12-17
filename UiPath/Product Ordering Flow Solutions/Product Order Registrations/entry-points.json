@@ -1,0 +1,31 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "14dbe54a-c356-415f-b863-2c087b2e16fb",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "in_Quentity": {
+            "type": "string",
+            "x-default-expression": "\"3\"",
+            "default": "3"
+          },
+          "in_Price": {
+            "type": "string",
+            "x-default-expression": "\"345\"",
+            "default": "345"
+          },
+          "in_Title": {
+            "type": "string",
+            "x-default-expression": "\"Iphone 11\"",
+            "default": "Iphone 11"
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Product.Order.Registrations",
+    "kind": "process",
+    "type": "process",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Product.Order.Registrations",
+        "kind": "Package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Process",
+      "jobPriority": "Medium",
+      "jobRecording": "Disabled",
+      "duration": null,
+      "frequency": null,
+      "quality": null,
+      "remoteControlAccess": "None",
+      "environmentVariables": "",
+      "referencedAssets": null,
+      "name": "Product.Order.Registrations",
+      "description": "Blank Process",
+      "package": {
+        "name": "Product.Order.Registrations",
+        "key": "Product.Order.Registrations:1.0.1"
+      },
+      "packageName": "Product.Order.Registrations",
+      "packageVersion": "1.0.1",
+      "entryPointUniqueId": "14dbe54a-c356-415f-b863-2c087b2e16fb",
+      "entryPointName": "Main.xaml",
+      "inputArguments": null,
+      "inputArgumentsSchema": null,
+      "outputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022properties\u0022: {\n    \u0022in_Quentity\u0022: {\n      \u0022type\u0022: \u0022string\u0022,\n      \u0022x-default-expression\u0022: \u0022\\\u00223\\\u0022\u0022,\n      \u0022default\u0022: \u00223\u0022\n    },\n    \u0022in_Price\u0022: {\n      \u0022type\u0022: \u0022string\u0022,\n      \u0022x-default-expression\u0022: \u0022\\\u0022345\\\u0022\u0022,\n      \u0022default\u0022: \u0022345\u0022\n    },\n    \u0022in_Title\u0022: {\n      \u0022type\u0022: \u0022string\u0022,\n      \u0022x-default-expression\u0022: \u0022\\\u0022Iphone 11\\\u0022\u0022,\n      \u0022default\u0022: \u0022Iphone 11\u0022\n    }\n  },\n  \u0022required\u0022: []\n}",
+      "outputArgumentsSchemaV2": null,
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Windows",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": "[{\u0022UniqueId\u0022:\u002214dbe54a-c356-415f-b863-2c087b2e16fb\u0022,\u0022Path\u0022:\u0022Main.xaml\u0022,\u0022DisplayName\u0022:null,\u0022InputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022in_Quentity\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n      \\\u0022x-default-expression\\\u0022: \\\u0022\\\\\\\u00223\\\\\\\u0022\\\u0022,\\n      \\\u0022default\\\u0022: \\\u00223\\\u0022\\n    },\\n    \\\u0022in_Price\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n      \\\u0022x-default-expression\\\u0022: \\\u0022\\\\\\\u0022345\\\\\\\u0022\\\u0022,\\n      \\\u0022default\\\u0022: \\\u0022345\\\u0022\\n    },\\n    \\\u0022in_Title\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n      \\\u0022x-default-expression\\\u0022: \\\u0022\\\\\\\u0022Iphone 11\\\\\\\u0022\\\u0022,\\n      \\\u0022default\\\u0022: \\\u0022Iphone 11\\\u0022\\n    }\\n  },\\n  \\\u0022required\\\u0022: []\\n}\u0022,\u0022OutputArguments\u0022:null,\u0022Type\u0022:1,\u0022TargetRuntime\u0022:null,\u0022ContentRoot\u0022:null,\u0022DataVariation\u0022:null,\u0022Id\u0022:7063556}]",
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "45b45ad1-3495-43af-927b-0834b77dcc3a"
+  }
+}

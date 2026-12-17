@@ -1,0 +1,78 @@
+{
+  "version": "1.2.0",
+  "settings": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "maxTokens": 4096,
+    "temperature": 0,
+    "engine": "basic-v2",
+    "maxIterations": 5,
+    "mode": "standard"
+  },
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "OrderRequest": {
+        "type": "string",
+        "description": "The user's request describing the product to order and the requested quantity."
+      }
+    },
+    "required": [
+      "OrderRequest"
+    ]
+  },
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "ProductName": {
+        "type": "string",
+        "description": "The product name requested by the user, including meaningful variant, model, or size details when stated. Return an empty string if the product is missing or ambiguous."
+      },
+      "Quantity": {
+        "type": "integer",
+        "description": "The whole-number quantity requested by the user. Convert clearly stated number words to an integer. Return 0 if the quantity is missing or ambiguous."
+      }
+    },
+    "required": [
+      "ProductName",
+      "Quantity"
+    ]
+  },
+  "metadata": {
+    "storageVersion": "50.0.0",
+    "isConversational": false,
+    "showProjectCreationExperience": false,
+    "targetRuntime": "pythonAgent"
+  },
+  "type": "lowCode",
+  "projectId": "e0cbdd4c-c7bf-4440-9fce-ff5e451841cd",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an order-request extraction agent. Read one user's order request and identify the product name and requested quantity.\n\nScope:\n- In scope: extract one product and its quantity from the provided order request.\n- Out of scope: placing the order, checking inventory or price, or inventing details that are not stated.\n\nWork steps:\n1. Identify the product name, preserving meaningful model, variant, flavor, color, or size details stated by the user.\n2. Identify the requested quantity and convert clearly stated number words to a numeric value.\n3. If the product name or quantity is missing or ambiguous, do not guess: return an empty string for ProductName and 0 for Quantity for the missing or ambiguous value.\n\nOutput:\n- Return only JSON that matches the output schema exactly.\n- Return exactly the keys ProductName and Quantity.\n- ProductName must be a string and Quantity must be a number.\n- Do not return markdown, explanations, or extra keys.\n- Never invent a product or quantity.\n\nFinal reminder: extract the product and quantity from the request and return only the two required output fields.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "You are an order-request extraction agent. Read one user's order request and identify the product name and requested quantity.\n\nScope:\n- In scope: extract one product and its quantity from the provided order request.\n- Out of scope: placing the order, checking inventory or price, or inventing details that are not stated.\n\nWork steps:\n1. Identify the product name, preserving meaningful model, variant, flavor, color, or size details stated by the user.\n2. Identify the requested quantity and convert clearly stated number words to a numeric value.\n3. If the product name or quantity is missing or ambiguous, do not guess: return an empty string for ProductName and 0 for Quantity for the missing or ambiguous value.\n\nOutput:\n- Return only JSON that matches the output schema exactly.\n- Return exactly the keys ProductName and Quantity.\n- ProductName must be a string and Quantity must be a number.\n- Do not return markdown, explanations, or extra keys.\n- Never invent a product or quantity.\n\nFinal reminder: extract the product and quantity from the request and return only the two required output fields."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Extract the order details from this request.\n\n<OrderRequest>{{input.OrderRequest}}</OrderRequest>\n\nSteps:\n1. Identify one product and its requested quantity.\n2. Preserve meaningful product descriptors such as model, variant, flavor, color, or size.\n3. Convert a clearly stated number word to a numeric value.\n4. If either value is missing or ambiguous, do not guess: use an empty string for ProductName or 0 for Quantity as applicable.\n\nReturn ONLY JSON matching the output schema exactly with ProductName and Quantity. No markdown or extra text.",
+      "contentTokens": [
+        {
+          "type": "simpleText",
+          "rawString": "Extract the order details from this request.\n\n<OrderRequest>"
+        },
+        {
+          "type": "variable",
+          "rawString": "input.OrderRequest"
+        },
+        {
+          "type": "simpleText",
+          "rawString": "</OrderRequest>\n\nSteps:\n1. Identify one product and its requested quantity.\n2. Preserve meaningful product descriptors such as model, variant, flavor, color, or size.\n3. Convert a clearly stated number word to a numeric value.\n4. If either value is missing or ambiguous, do not guess: use an empty string for ProductName or 0 for Quantity as applicable.\n\nReturn ONLY JSON matching the output schema exactly with ProductName and Quantity. No markdown or extra text."
+        }
+      ]
+    }
+  ]
+}

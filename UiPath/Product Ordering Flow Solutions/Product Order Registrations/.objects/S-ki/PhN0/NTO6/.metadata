@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome UiPath Complete Guide  Demo  andersjen",
+  "Type": "Screen",
+  "Id": "NTO6nDEAdkCwRY0yxtkfeQ",
+  "Reference": "eky7mTqcMEmAm_0Wsh-gcw/NTO6nDEAdkCwRY0yxtkfeQ",
+  "ParentRef": "eky7mTqcMEmAm_0Wsh-gcw/PhN0Dbr8SU-rjema8tBgDw",
+  "Created": "2026-12-17T13:38:14.600761Z",
+  "Updated": "2026-12-17T13:38:14.600761Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "SolutionId": "a6151105-8fb6-4014-f16d-08df5b6911d2",
+  "Projects": [
+    {
+      "ProjectId": "0c07183c-b4d2-4f26-934c-352ecbddf081",
+      "ProjectRelativePath": "ProductInfo API Workflow/project.uiproj"
+    },
+    {
+      "ProjectId": "e0cbdd4c-c7bf-4440-9fce-ff5e451841cd",
+      "ProjectRelativePath": "Product Agent/project.uiproj"
+    }
+  ]
+}

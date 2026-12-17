@@ -1,0 +1,37 @@
+{
+  "fileName": "evaluation-set-default.json",
+  "id": "87a77d94-e0a7-404c-8b31-a5c16fde7340",
+  "name": "Default Evaluation Set",
+  "batchSize": 10,
+  "evaluatorRefs": [
+    "9d51a0c7-b64c-42c5-8cca-406e34e9f672"
+  ],
+  "evaluations": [
+    {
+      "id": "6becec30-0e14-4420-9144-fc2005b6f094",
+      "name": "Debug Run 12/17/2026, 9:25:02 AM",
+      "inputs": {
+        "OrderRequest": "I want to order 5 toy trucks"
+      },
+      "expectedOutput": {
+        "ProductName": "toy trucks",
+        "Quantity": 5
+      },
+      "expectedAgentBehavior": "",
+      "simulationInstructions": "",
+      "simulateInput": false,
+      "inputGenerationInstructions": "",
+      "simulateTools": false,
+      "evalSetId": "87a77d94-e0a7-404c-8b31-a5c16fde7340",
+      "createdAt": "2026-12-17T07:25:02.900Z",
+      "updatedAt": "2026-12-17T07:25:02.900Z",
+      "source": "firstSuccessfulRun"
+    }
+  ],
+  "modelSettings": [],
+  "createdAt": "2026-12-17T07:14:44.546Z",
+  "updatedAt": "2026-12-17T07:25:02.900Z",
+  "agentMemoryEnabled": false,
+  "agentMemorySettings": [],
+  "lineByLineEvaluation": false
+}

@@ -1,0 +1,26 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "ProductInfo API Workflow",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "projectKey": "0c924898-7912-49f4-ae49-3369b68fc272",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": null,
+      "fileReference": null,
+      "name": "ProductInfo API Workflow",
+      "description": null
+    },
+    "locks": [],
+    "key": "088e9a8c-8ccd-4e38-9854-58a814f68e64"
+  }
+}

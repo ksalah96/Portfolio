@@ -1,0 +1,14 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "e62cd6b9-13dd-465a-ec4b-08df5c1de44d",
+  "SolutionName": "Product Ordering Flow Solutions",
+  "Projects": [
+    {
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "BPMN/project.uiproj",
+      "Id": "d0566269-2449-4242-b999-7106d48a17ec"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}
